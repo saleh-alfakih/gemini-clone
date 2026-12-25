@@ -106,7 +106,7 @@ export default function Chat() {
               }
             }}
             autoFocus
-            placeholder="Speak freely from your soul, I just machine you stupid psycho"
+            placeholder="Speak freely from your soul."
             id="prompt"
           ></textarea>
           <div

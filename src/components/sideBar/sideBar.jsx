@@ -154,7 +154,7 @@ export default function SideBar() {
                   icon: <InfoCircle />,
                   optionFun: () => setMsgPopUpOP(() => ({
                       isOpen: true,
-                      msgText: "Build a Gemini Clone using React and the Gemini API.\n writing all the code independently,\n using AI strictly for troubleshooting and questions.",
+                      msgText: "Build a Gemini Clone using React and the Gemini API.",
                       type: "normal",
                       btnAction: "↗ GitHub",
                       funAction: () => {

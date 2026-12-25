@@ -5,8 +5,6 @@ import { defineConfig } from "vite";
 export default defineConfig({
   plugins: [react()],
   server: {
-    allowedHosts: [
-      "wed-tapes-taxation-consists.trycloudflare.com",
-    ],
+    allowedHosts: ["psi-knights-rows-charlie.trycloudflare.com"],
   },
 });
