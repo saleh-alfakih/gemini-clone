@@ -11,8 +11,8 @@ A React + Vite Ai chat powered by Google's Gemini API
 
 ## Screenshots
 
-![Desktop dark mode chat view with model selector](desktop-dark-chat.png)
+![Desktop dark mode chat view with model selector](screenshots/desktop-dark-chat.png)
 
-![Expanded sidebar with recent chats and settings menu](sidebar-settings-menu.png)
+![Expanded sidebar with recent chats and settings menu](screenshots/sidebar-settings-menu.png)
 
-![Mobile light mode chat view](mobile-light-chat.png)
+![Mobile light mode chat view](screenshots/mobile-light-chat.png)
